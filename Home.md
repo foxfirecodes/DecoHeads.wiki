@@ -6,4 +6,4 @@ If you have any problems, feel free to open a ticket in the issues section. I'll
 # Pages
 [Commands & Permissions](https://github.com/Rayzr522/DecoHeads/wiki/Commands-&-Permissions)
 
-[Todo list](https://github.com/Rayzr522/DecoHeads/wiki/Commands-&-Permissions)
+[Todo list](https://github.com/Rayzr522/DecoHeads/wiki/Todo-list)
