@@ -8,6 +8,10 @@
     <td>decoheads.use</td>
   </tr>
   <tr>
+    <td>/decoheads <page #></td>
+    <td>decoheads.use</td>
+  </tr>
+  <tr>
     <td>/decoheads reload</td>
     <td>decoheads.reload</td>
   </tr>
