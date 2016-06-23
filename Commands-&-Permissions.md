@@ -4,11 +4,7 @@
     <th>Permission</th>
   </thead>
   <tr>
-    <td>/decoheads</td>
-    <td>decoheads.use</td>
-  </tr>
-  <tr>
-    <td>/decoheads <page #></td>
+    <td>/decoheads [page #]</td>
     <td>decoheads.use</td>
   </tr>
   <tr>
