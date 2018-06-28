@@ -42,3 +42,11 @@ Permission: `decoheads.admin.add`
 > Adds the head you're currently holding in your hand as a custom head in the given category, with the optional given cost.
 
 > **Warning:** if this command fails, it may be because the server has yet to cache the skin of the skull. An easy way to fix this is to place the head on the ground, toss out the item in your hand, and then pick it up again.
+
+# Permissions
+
+## `decoheads.category.<name>`
+> Gives you access to a certain category. Category names are: `food`, `tech`, `letters`, `mini-blocks`, `household-items`, `colors`, `mobs`, `characters`, `pokemon`, `flags`, `emoji`, `misc`.
+
+## `decoheads.head.<name>`
+> Gives you access to a certain head. The permission is the name of the head in all lower case, with all spaces and special characters replaced with `-`.
