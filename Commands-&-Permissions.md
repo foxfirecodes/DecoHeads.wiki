@@ -43,6 +43,18 @@ Permission: `decoheads.admin.add`
 
 > **Warning:** if this command fails, it may be because the server has yet to cache the skin of the skull. An easy way to fix this is to place the head on the ground, toss out the item in your hand, and then pick it up again.
 
+### `/decoheadsadmin remove <name>`
+Permission: `decoheads.admin.remove`
+> Removes the head with the given name from DecoHeads.
+
+### `/decoheadsadmin disable <name>`
+Permission: `decoheads.admin.disable`
+> Disables the head with the given name from being purchased or obtained.
+
+### `/decoheadsadmin enable <name>`
+Permission: `decoheads.admin.enable`
+> Allows the head with the given name to be purchased or obtained again.
+
 # Permissions
 
 ## `decoheads.category.<name>`
@@ -50,3 +62,6 @@ Permission: `decoheads.admin.add`
 
 ## `decoheads.head.<name>`
 > Gives you access to a certain head. The permission is the name of the head in all lower case, with all spaces and special characters replaced with `-`.
+
+## `decoheads.free.<name>`
+> Allows you to get the head with the given name for free. The permission is the name of the head in all lower case, with all spaces and special characters replaced with `-`. (Same as above)
