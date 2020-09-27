@@ -1,3 +1,5 @@
+### In order to set up permissions on a Bukkit/Spigot server, you will need a permissions plugin. I STRONGLY recommend [LuckPerms](https://luckperms.net/) (see the [LuckPerms wiki](https://luckperms.net/wiki/Home) for instructions on how to use it).
+
 # Commands
 
 ## User
@@ -59,9 +61,15 @@ Permission: `decoheads.admin.enable`
 
 ## `decoheads.category.<name>`
 > Gives you access to a certain category. Category names are: `food`, `tech`, `letters`, `mini-blocks`, `household-items`, `colors`, `mobs`, `characters`, `pokemon`, `flags`, `emoji`, `misc`.
+>
+> Use `decoheads.category.*` to give access to all categories.
 
 ## `decoheads.head.<name>`
 > Gives you access to a certain head. The permission is the name of the head in all lower case, with all spaces and special characters replaced with `-`.
+>
+> Use `decoheads.head.*` to give access to all heads.
 
 ## `decoheads.free.<name>`
 > Allows you to get the head with the given name for free. The permission is the name of the head in all lower case, with all spaces and special characters replaced with `-`. (Same as above)
+>
+> Use `decoheads.free.*` to make all heads free. (not necessary if economy mode is disabled or default price is free)
